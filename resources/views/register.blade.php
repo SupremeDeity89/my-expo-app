@@ -2,7 +2,7 @@
 @section('title', 'Create account · Flashcards')
 
 @section('content')
-<main class="auth">
+    <main class="auth">
     <section class="sheet">
         <div class="sheet-head">
             <h1>Create your account</h1>
